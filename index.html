@@ -1,0 +1,1096 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>Radhika Trader | Disciplined Index &amp; Equity Research Community</title>
+  <meta name="description"
+    content="Structured daily market notes on Nifty 50, Bank Nifty, and Sensex with clear invalidation levels, risk-first position sizing, and direct WhatsApp & Telegram community support." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;600;700&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+  <!-- Top Market Context Strip -->
+  <div class="context-strip" role="region" aria-label="Market Focus Strip">
+    <div class="context-strip-inner">
+      <span class="context-badge"><span class="dot"></span> Research Desk</span>
+      <div class="context-items">
+        <span class="context-item"><strong>Nifty 50</strong> Structure &amp; Key Zones</span>
+        <span class="context-item"><strong>Bank Nifty</strong> Intraday Context</span>
+        <span class="context-item"><strong>Sensex</strong> Broad Trend Notes</span>
+        <span class="context-item"><strong>Risk First</strong> Size Before Entry</span>
+        <span class="context-item"><strong>WhatsApp &amp; Telegram</strong> Direct Desk Support</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Sticky Header -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="brand" aria-label="Radhika Trader Home">
+        <div class="brand-mark">RT</div>
+        <div class="brand-text">
+          <span class="brand-name" data-cfg="brandName">Radhika Trader</span>
+          <span class="brand-sub" data-cfg="brandSubtitle">Market Structure &amp; Risk Education</span>
+        </div>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary Navigation">
+        <a href="#method" data-i18n="nav_method">Methodology</a>
+        <a href="#cases" data-i18n="nav_cases">Case Studies</a>
+        <a href="#calculator" data-i18n="nav_calc">Risk Calculator</a>
+        <a href="#founder" data-i18n="nav_founder">Founder</a>
+        <a href="#plans" data-i18n="nav_plans">Plans</a>
+        <a href="#faq" data-i18n="nav_faq">FAQ</a>
+      </nav>
+
+      <div class="header-actions">
+        <div class="lang-switcher" role="group" aria-label="Language Selector">
+          <button type="button" class="lang-btn active" data-lang="en">EN</button>
+          <button type="button" class="lang-btn" data-lang="hi">हि</button>
+        </div>
+        <a href="https://t.me/+WC3pLHsRk4VjYmY1" class="btn btn-primary" data-telegram-channel target="_blank"
+          rel="noopener noreferrer">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+            aria-hidden="true">
+            <path d="M22 2L11 13" />
+            <path d="M22 2L15 22L11 13L2 9L22 2Z" />
+          </svg>
+          <span data-i18n="btn_telegram">Telegram</span>
+        </a>
+        <a href="https://wa.me/27687207274" class="btn btn-whatsapp" data-whatsapp-link target="_blank"
+          rel="noopener noreferrer">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+            aria-hidden="true">
+            <path
+              d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z" />
+          </svg>
+          <span data-i18n="btn_whatsapp">WhatsApp</span>
+        </a>
+        <button type="button" class="mobile-menu-toggle" id="openMobileMenu" aria-label="Open menu">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <line x1="3" y1="6" x2="21" y2="6" />
+            <line x1="3" y1="12" x2="21" y2="12" />
+            <line x1="3" y1="18" x2="21" y2="18" />
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Navigation Drawer -->
+  <div class="mobile-drawer" id="mobileDrawer" aria-hidden="true">
+    <div class="mobile-drawer-panel">
+      <div class="mobile-drawer-header">
+        <span class="brand-name">Radhika Trader</span>
+        <button type="button" class="modal-close" id="closeMobileMenu" aria-label="Close menu">&times;</button>
+      </div>
+      <nav class="mobile-nav-list">
+        <a href="#method" class="mobile-nav-link">Methodology</a>
+        <a href="#cases" class="mobile-nav-link">Case Studies</a>
+        <a href="#calculator" class="mobile-nav-link">Risk Calculator</a>
+        <a href="#founder" class="mobile-nav-link">Founder</a>
+        <a href="#plans" class="mobile-nav-link">Plans</a>
+        <a href="#faq" class="mobile-nav-link">FAQ</a>
+      </nav>
+      <div style="margin-top:auto; display:flex; flex-direction:column; gap:10px;">
+        <a href="https://t.me/+WC3pLHsRk4VjYmY1" class="btn btn-primary btn-lg" data-telegram-channel target="_blank"
+          rel="noopener noreferrer">Join Free Telegram</a>
+        <a href="https://wa.me/27687207274" class="btn btn-whatsapp btn-lg" data-whatsapp-link target="_blank"
+          rel="noopener noreferrer">Chat on WhatsApp</a>
+      </div>
+    </div>
+  </div>
+
+  <main id="top">
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <div class="hero-pill">
+            <span class="pulse"></span>
+            <span data-i18n="hero_pill">Structured Index &amp; Equity Learning Desk</span>
+          </div>
+          <h1 class="hero-title" data-i18n="hero_title">
+            Trade With Clarity.<br />Protect Capital <em>First.</em>
+          </h1>
+          <p class="hero-desc" data-i18n="hero_desc">
+            Daily pre-market structure notes on <strong>Nifty 50, Bank Nifty, and Sensex</strong>—paired with defined
+            invalidation levels, risk-reward framing, and direct WhatsApp &amp; Telegram desk guidance.
+          </p>
+          <div class="hero-cta-row">
+            <a href="https://t.me/+WC3pLHsRk4VjYmY1" class="btn btn-primary btn-lg" data-telegram-channel
+              target="_blank" rel="noopener noreferrer">
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                aria-hidden="true">
+                <path d="M22 2L11 13" />
+                <path d="M22 2L15 22L11 13L2 9L22 2Z" />
+              </svg>
+              <span data-i18n="hero_cta_tg">Join Free Telegram</span>
+            </a>
+            <a href="https://wa.me/27687207274" class="btn btn-whatsapp btn-lg" data-whatsapp-link target="_blank"
+              rel="noopener noreferrer">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                aria-hidden="true">
+                <path
+                  d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z" />
+              </svg>
+              <span data-i18n="hero_cta_wa">Chat on WhatsApp</span>
+            </a>
+            <button type="button" class="btn btn-outline btn-lg" data-open-inquiry="General Inquiry">
+              <span data-i18n="hero_cta_book">Contact Desk</span>
+            </button>
+          </div>
+
+          <div class="hero-metrics">
+            <div class="metric-card">
+              <div class="metric-val">9+ Yrs</div>
+              <div class="metric-label" data-i18n="metric_1">Market Structure Study</div>
+            </div>
+            <div class="metric-card">
+              <div class="metric-val">2 Lang</div>
+              <div class="metric-label" data-i18n="metric_2">English &amp; Hindi</div>
+            </div>
+            <div class="metric-card">
+              <div class="metric-val">1:2+</div>
+              <div class="metric-label" data-i18n="metric_3">Risk-Reward Discipline</div>
+            </div>
+            <div class="metric-card">
+              <div class="metric-val">Direct</div>
+              <div class="metric-label" data-i18n="metric_4">WhatsApp &amp; Telegram Desk</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <div class="founder-showcase">
+            <div class="founder-photo-wrap">
+              <img src="assets/radhika-founder.jpg" alt="Radhika, Founder of Radhika Trader" />
+            </div>
+            <div class="founder-float-card">
+              <div class="founder-float-top">
+                <div>
+                  <div class="founder-float-name" data-cfg="founderName">Radhika</div>
+                  <div class="founder-float-role" data-cfg="founderExperience">9+ Years in Indian Markets</div>
+                </div>
+                <span class="brief-tag">Sample Note Format</span>
+              </div>
+              <div class="brief-preview-grid">
+                <div class="brief-stat">
+                  <div class="brief-stat-k">Focus</div>
+                  <div class="brief-stat-v">NIFTY 50</div>
+                </div>
+                <div class="brief-stat">
+                  <div class="brief-stat-k">Risk Rule</div>
+                  <div class="brief-stat-v">1.0% Max</div>
+                </div>
+                <div class="brief-stat">
+                  <div class="brief-stat-k">Structure</div>
+                  <div class="brief-stat-v pos">1 : 2.4 R:R</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Trust Strip -->
+    <div class="trust-strip">
+      <div class="container trust-grid">
+        <div class="trust-item">
+          <span class="trust-icon">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z" />
+              <path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z" />
+            </svg>
+          </span>
+          <span>Research-Backed Market Notes</span>
+        </div>
+        <div class="trust-item">
+          <span class="trust-icon">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+            </svg>
+          </span>
+          <span>Clear Stop-Loss &amp; Invalidation</span>
+        </div>
+        <div class="trust-item">
+          <span class="trust-icon">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path
+                d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z" />
+            </svg>
+          </span>
+          <span>1-Click WhatsApp Desk Support</span>
+        </div>
+        <div class="trust-item">
+          <span class="trust-icon">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <circle cx="12" cy="12" r="10" />
+              <path d="M12 6v6l4 2" />
+            </svg>
+          </span>
+          <span>Free Community Before Any Plan</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Interactive Methodology Workbench -->
+    <section class="section" id="method">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow" data-i18n="method_eyebrow">Our 4-Stage Process</span>
+          <h2 class="section-title" data-i18n="method_title">A Repeatable Framework, <span>Not Guesswork</span></h2>
+          <p class="section-subtitle" data-i18n="method_sub">Select any stage below to inspect how daily market notes
+            and educational trade setups are structured before market open.</p>
+        </div>
+
+        <div class="method-workbench">
+          <div class="method-steps" role="tablist" aria-label="Methodology Steps">
+            <button type="button" class="method-step-btn active" data-step="0" role="tab" aria-selected="true">
+              <span class="method-num">01</span>
+              <div>
+                <div class="method-step-title">Pre-Market Structure Mapping</div>
+                <div class="method-step-desc">Multi-timeframe supply/demand zones and previous day high-low context.
+                </div>
+              </div>
+            </button>
+            <button type="button" class="method-step-btn" data-step="1" role="tab" aria-selected="false">
+              <span class="method-num">02</span>
+              <div>
+                <div class="method-step-title">Defined Invalidation First</div>
+                <div class="method-step-desc">Every thesis includes where the idea fails before entry is considered.
+                </div>
+              </div>
+            </button>
+            <button type="button" class="method-step-btn" data-step="2" role="tab" aria-selected="false">
+              <span class="method-num">03</span>
+              <div>
+                <div class="method-step-title">Position Sizing &amp; Risk Cap</div>
+                <div class="method-step-desc">Lot size adapts to stop-loss distance so a single loss stays controlled.
+                </div>
+              </div>
+            </button>
+            <button type="button" class="method-step-btn" data-step="3" role="tab" aria-selected="false">
+              <span class="method-num">04</span>
+              <div>
+                <div class="method-step-title">Post-Market Journal Review</div>
+                <div class="method-step-desc">End-of-day chart walkthroughs covering both winning and stopped-out
+                  setups.</div>
+              </div>
+            </button>
+          </div>
+
+          <div class="method-detail-panel" id="methodPanel" role="tabpanel">
+            <div>
+              <div class="method-panel-kicker" id="methodKicker">STAGE 01 · PREPARATION</div>
+              <h3 class="method-panel-title" id="methodPanelTitle">Pre-Market Structure Mapping</h3>
+              <p class="method-panel-copy" id="methodPanelCopy">
+                Before the 9:15 AM bell, we map higher-timeframe liquidity levels, key swing highs/lows, and
+                institutional reference zones across Nifty 50, Bank Nifty, and Sensex.
+              </p>
+              <ul class="method-checklist" id="methodChecklist">
+                <li>
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                    <polyline points="20 6 9 17 4 12" />
+                  </svg>
+                  <span>Previous Day High (PDH), Previous Day Low (PDL), and VWAP anchor zones</span>
+                </li>
+                <li>
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                    <polyline points="20 6 9 17 4 12" />
+                  </svg>
+                  <span>Identification of trend vs. range-bound sessions to avoid overtrading</span>
+                </li>
+                <li>
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                    <polyline points="20 6 9 17 4 12" />
+                  </svg>
+                  <span>Shared cleanly in English and Hindi notes</span>
+                </li>
+              </ul>
+            </div>
+            <div class="method-rule-box" id="methodRuleBox">
+              <strong>Core Principle:</strong> No level is treated as a prediction—levels are reaction zones where price
+              behavior confirms or invalidates the thesis.
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Case Studies / Example Setups (Clean Custom SVG Diagrams) -->
+    <section class="section section-surface" id="cases">
+      <div class="container">
+        <div class="cases-toolbar">
+          <div class="section-header" style="margin-bottom:0;">
+            <span class="eyebrow eyebrow-gold" data-i18n="cases_eyebrow">Archived Case Studies</span>
+            <h2 class="section-title" data-i18n="cases_title">How Notes Are <span>Written &amp; Reviewed</span></h2>
+            <p class="section-subtitle" data-i18n="cases_sub">Illustrative historical examples showing structure,
+              invalidation, and risk-reward framing. Past examples are not forecasts.</p>
+          </div>
+          <div class="filter-tabs" role="tablist" aria-label="Filter Setup Examples">
+            <button type="button" class="filter-tab active" data-filter="all">All</button>
+            <button type="button" class="filter-tab" data-filter="nifty">Nifty 50</button>
+            <button type="button" class="filter-tab" data-filter="banknifty">Bank Nifty</button>
+            <button type="button" class="filter-tab" data-filter="equity">Equities</button>
+          </div>
+        </div>
+
+        <div class="cases-grid">
+          <!-- Card 1: Nifty 50 Bullish CE -->
+          <article class="case-card" data-category="nifty">
+            <div class="case-meta">
+              <span>Tue, 18 Nov 2025 · 15m</span>
+              <span class="case-badge">Long Structure</span>
+            </div>
+            <h3 class="case-title">NIFTY 50 · INTRADAY CE</h3>
+            <div class="case-chart">
+              <svg viewBox="0 0 300 140" aria-label="Nifty 50 bullish structure diagram">
+                <line x1="16" y1="30" x2="284" y2="30" stroke="#34d399" stroke-dasharray="4 4" stroke-width="1.2" />
+                <line x1="16" y1="92" x2="284" y2="92" stroke="#94a3b8" stroke-dasharray="3 3" stroke-width="1" />
+                <line x1="16" y1="116" x2="284" y2="116" stroke="#f87171" stroke-dasharray="4 4" stroke-width="1.2" />
+                <rect x="170" y="30" width="96" height="62" fill="#10b981" opacity="0.16" rx="4" />
+                <rect x="170" y="92" width="96" height="24" fill="#ef4444" opacity="0.14" rx="4" />
+                <polyline points="20,76 48,68 74,84 102,72 132,96 158,88 184,66 212,54 244,32 272,26" fill="none"
+                  stroke="#f8fafc" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
+                <circle cx="158" cy="88" r="4" fill="#f59e0b" />
+                <text x="22" y="25" font-size="9" font-family="JetBrains Mono" fill="#34d399">Target 24,720</text>
+                <text x="22" y="88" font-size="9" font-family="JetBrains Mono" fill="#e2e8f0">Entry 24,580</text>
+                <text x="22" y="130" font-size="9" font-family="JetBrains Mono" fill="#f87171">Invalidation
+                  24,520</text>
+              </svg>
+            </div>
+            <div class="case-levels">
+              <div class="level-box"><span>Entry</span><strong>24,580</strong></div>
+              <div class="level-box"><span>Stop-Loss</span><strong>24,520</strong></div>
+              <div class="level-box"><span>Target</span><strong class="target">24,720</strong></div>
+            </div>
+            <p class="case-note">Higher-low reclaim above VWAP &amp; previous session support. <strong>+140 pts (1 : 2.3
+                R:R)</strong>.</p>
+          </article>
+
+          <!-- Card 2: Bank Nifty Bearish PE (Accurate downward setup) -->
+          <article class="case-card" data-category="banknifty">
+            <div class="case-meta">
+              <span>Thu, 20 Nov 2025 · 15m</span>
+              <span class="case-badge short">Short Structure</span>
+            </div>
+            <h3 class="case-title">BANK NIFTY · INTRADAY PE</h3>
+            <div class="case-chart">
+              <svg viewBox="0 0 300 140" aria-label="Bank Nifty bearish structure diagram">
+                <line x1="16" y1="26" x2="284" y2="26" stroke="#f87171" stroke-dasharray="4 4" stroke-width="1.2" />
+                <line x1="16" y1="52" x2="284" y2="52" stroke="#94a3b8" stroke-dasharray="3 3" stroke-width="1" />
+                <line x1="16" y1="112" x2="284" y2="112" stroke="#34d399" stroke-dasharray="4 4" stroke-width="1.2" />
+                <rect x="165" y="26" width="102" height="26" fill="#ef4444" opacity="0.14" rx="4" />
+                <rect x="165" y="52" width="102" height="60" fill="#10b981" opacity="0.16" rx="4" />
+                <polyline points="20,66 48,46 80,58 110,38 142,48 166,54 196,76 226,94 256,110 276,116" fill="none"
+                  stroke="#f8fafc" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
+                <circle cx="166" cy="54" r="4" fill="#f59e0b" />
+                <text x="22" y="21" font-size="9" font-family="JetBrains Mono" fill="#f87171">Invalidation 52,850</text>
+                <text x="22" y="48" font-size="9" font-family="JetBrains Mono" fill="#e2e8f0">Entry 52,600</text>
+                <text x="22" y="126" font-size="9" font-family="JetBrains Mono" fill="#34d399">Target 51,950</text>
+              </svg>
+            </div>
+            <div class="case-levels">
+              <div class="level-box"><span>Entry</span><strong>52,600</strong></div>
+              <div class="level-box"><span>Stop-Loss</span><strong>52,850</strong></div>
+              <div class="level-box"><span>Target</span><strong class="target">51,950</strong></div>
+            </div>
+            <p class="case-note">Supply rejection at opening range high with breakdown below support. <strong>650 pts
+                down-move (1 : 2.6 R:R)</strong>.</p>
+          </article>
+
+          <!-- Card 3: Equity Swing Cash -->
+          <article class="case-card" data-category="equity">
+            <div class="case-meta">
+              <span>Mon, 24 Nov 2025 · 1H</span>
+              <span class="case-badge">Swing Cash</span>
+            </div>
+            <h3 class="case-title">RELIANCE · CASH SWING</h3>
+            <div class="case-chart">
+              <svg viewBox="0 0 300 140" aria-label="Reliance swing cash diagram">
+                <line x1="16" y1="28" x2="284" y2="28" stroke="#34d399" stroke-dasharray="4 4" stroke-width="1.2" />
+                <line x1="16" y1="88" x2="284" y2="88" stroke="#94a3b8" stroke-dasharray="3 3" stroke-width="1" />
+                <line x1="16" y1="114" x2="284" y2="114" stroke="#f87171" stroke-dasharray="4 4" stroke-width="1.2" />
+                <rect x="160" y="28" width="108" height="60" fill="#10b981" opacity="0.16" rx="4" />
+                <rect x="160" y="88" width="108" height="26" fill="#ef4444" opacity="0.14" rx="4" />
+                <polyline points="20,98 52,92 84,96 114,82 140,86 164,84 194,64 224,48 256,30 278,26" fill="none"
+                  stroke="#f8fafc" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
+                <circle cx="164" cy="84" r="4" fill="#f59e0b" />
+                <text x="22" y="23" font-size="9" font-family="JetBrains Mono" fill="#34d399">Target ₹1,345</text>
+                <text x="22" y="83" font-size="9" font-family="JetBrains Mono" fill="#e2e8f0">Entry ₹1,285</text>
+                <text x="22" y="128" font-size="9" font-family="JetBrains Mono" fill="#f87171">Invalidation
+                  ₹1,260</text>
+              </svg>
+            </div>
+            <div class="case-levels">
+              <div class="level-box"><span>Entry</span><strong>₹1,285</strong></div>
+              <div class="level-box"><span>Stop-Loss</span><strong>₹1,260</strong></div>
+              <div class="level-box"><span>Target</span><strong class="target">₹1,345</strong></div>
+            </div>
+            <p class="case-note">Multi-day consolidation breakout with volume expansion. <strong>+4.7% move (1 : 2.4
+                R:R)</strong>.</p>
+          </article>
+        </div>
+
+        <p class="cases-disclaimer">
+          Note: Charts above are schematic educational examples illustrating risk-reward framing. Past moves do not
+          guarantee future market outcomes.
+        </p>
+      </div>
+    </section>
+
+    <!-- Interactive Position Size & Risk Calculator -->
+    <section class="section" id="calculator">
+      <div class="container">
+        <div class="calc-wrapper">
+          <div class="calc-copy">
+            <span class="eyebrow">Interactive Utility</span>
+            <h3>Position Size &amp; Risk Calculator</h3>
+            <p>
+              Discipline starts before clicking Buy or Sell. Enter your trading capital, max risk per trade, and
+              stop-loss distance to see how many units or lots keep your downside capped.
+            </p>
+            <a href="https://wa.me/27687207274" class="btn btn-whatsapp" data-whatsapp-link target="_blank"
+              rel="noopener noreferrer">
+              Discuss Risk Management on WhatsApp
+            </a>
+          </div>
+          <div class="calc-form">
+            <div class="calc-inputs">
+              <div class="field">
+                <label for="calcCapital">Trading Capital (₹)</label>
+                <input type="number" id="calcCapital" value="100000" min="5000" step="5000" />
+              </div>
+              <div class="field">
+                <label for="calcRiskPct">Max Risk / Trade (%)</label>
+                <input type="number" id="calcRiskPct" value="1.5" min="0.25" max="10" step="0.25" />
+              </div>
+              <div class="field">
+                <label for="calcSlPoints">Stop-Loss Distance (pts / ₹)</label>
+                <input type="number" id="calcSlPoints" value="30" min="1" step="1" />
+              </div>
+              <div class="field">
+                <label for="calcLotSize">Lot Size (1 for Equity)</label>
+                <select id="calcLotSize">
+                  <option value="75">Nifty 50 (75)</option>
+                  <option value="30">Bank Nifty (30)</option>
+                  <option value="20">Sensex (20)</option>
+                  <option value="1">Equity Cash (1)</option>
+                </select>
+              </div>
+            </div>
+            <div class="calc-results">
+              <div class="calc-res-box">
+                <span>Max Rupee Risk</span>
+                <strong id="resMaxRisk">₹1,500</strong>
+              </div>
+              <div class="calc-res-box">
+                <span>Max Units / Qty</span>
+                <strong id="resUnits">50</strong>
+              </div>
+              <div class="calc-res-box">
+                <span>Suggested Lots</span>
+                <strong id="resLots">0 Lots</strong>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Founder Story -->
+    <section class="section section-surface" id="founder">
+      <div class="container founder-grid">
+        <div class="founder-frame">
+          <img src="assets/radhika-founder.jpg" alt="Radhika — Founder of Radhika Trader" />
+        </div>
+        <div>
+          <span class="eyebrow" data-i18n="founder_eyebrow">Meet Your Mentor</span>
+          <h2 class="section-title" data-i18n="founder_title">Trading With <span>Radhika</span></h2>
+          <p class="section-subtitle" style="margin-bottom:16px;" data-i18n="founder_lead">
+            Nine years of navigating Indian market cycles—built on patience, structured charts, and capital protection.
+          </p>
+          <p style="color:var(--ink-secondary); margin-bottom:14px;">
+            I started <strong>Radhika Trader</strong> to replace noisy market hype with calm, structured learning.
+            Instead of chasing dozens of random tips, our community focuses on clean price structure, clear invalidation
+            levels, and emotional discipline.
+          </p>
+          <p style="color:var(--ink-secondary);">
+            Every note shared inside the community explains <em>why</em> a level matters, <em>where</em> the view
+            becomes invalid, and how to size the trade responsibly. You stay in complete control of every execution
+            decision.
+          </p>
+          <blockquote class="founder-quote">
+            <strong>My Commitment:</strong> Help serious learners in English and Hindi build patience, technical
+            clarity, and strict risk discipline—with zero unrealistic profit claims.
+          </blockquote>
+          <div class="founder-pillars">
+            <div class="pillar-item">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4">
+                <polyline points="20 6 9 17 4 12" />
+              </svg>
+              <span>Daily Market Structure Notes</span>
+            </div>
+            <div class="pillar-item">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4">
+                <polyline points="20 6 9 17 4 12" />
+              </svg>
+              <span>English &amp; Hindi</span>
+            </div>
+            <div class="pillar-item">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4">
+                <polyline points="20 6 9 17 4 12" />
+              </svg>
+              <span>Intraday Options &amp; Cash Focus</span>
+            </div>
+            <div class="pillar-item">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4">
+                <polyline points="20 6 9 17 4 12" />
+              </svg>
+              <span>Direct WhatsApp Onboarding</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Plans & Onboarding -->
+    <section class="section" id="plans">
+      <div class="container">
+        <div class="section-header centered">
+          <span class="eyebrow" data-i18n="plans_eyebrow">Membership &amp; Access</span>
+          <h2 class="section-title" data-i18n="plans_title">Start Free. Upgrade Only If You Need <span>Deeper
+              Structure.</span></h2>
+          <p class="section-subtitle" data-i18n="plans_sub">Join the free Telegram channel first to evaluate our
+            research style. Connect directly on WhatsApp whenever you want plan guidance.</p>
+        </div>
+
+        <div class="free-community-banner">
+          <div>
+            <div style="font-weight:700; font-size:1.12rem; margin-bottom:4px;">Free Telegram &amp; WhatsApp Desk</div>
+            <div style="font-size:0.9rem; color:var(--ink-secondary);">Daily pre-market structure notes &amp;
+              educational charts. Zero fee, zero commitment.</div>
+          </div>
+          <div class="free-community-actions">
+            <a href="https://t.me/+WC3pLHsRk4VjYmY1" class="btn btn-primary" data-telegram-channel target="_blank"
+              rel="noopener noreferrer">Join Free Telegram</a>
+            <a href="https://wa.me/27687207274" class="btn btn-whatsapp" data-whatsapp-link target="_blank"
+              rel="noopener noreferrer">Message on WhatsApp</a>
+          </div>
+        </div>
+
+        <div class="compliance-badges">
+          <span class="compliance-chip">Educational Community</span>
+          <span class="compliance-chip">Not a SEBI-Registered Adviser</span>
+          <span class="compliance-chip">No Guaranteed Returns</span>
+          <span class="compliance-chip">Transparent WhatsApp Support</span>
+        </div>
+
+        <div class="plans-grid">
+          <!-- Tier 1 -->
+          <div class="plan-card">
+            <div class="plan-tier">Starter</div>
+            <h3 class="plan-name">Starter Desk</h3>
+            <p class="plan-desc">Focused daily structure for learners building consistency.</p>
+            <div class="plan-price-wrap">
+              <div class="plan-price">₹500</div>
+              <div class="plan-period">30 days access</div>
+            </div>
+            <ul class="plan-features">
+              <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                  <polyline points="20 6 9 17 4 12" />
+                </svg><span>2–3 intraday study setups daily</span></li>
+              <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                  <polyline points="20 6 9 17 4 12" />
+                </svg><span>Nifty 50 &amp; Bank Nifty coverage</span></li>
+              <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                  <polyline points="20 6 9 17 4 12" />
+                </svg><span>Entry zone, invalidation &amp; targets</span></li>
+              <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                  <polyline points="20 6 9 17 4 12" />
+                </svg><span>Private Telegram + WhatsApp desk</span></li>
+            </ul>
+            <div class="plan-actions">
+              <a href="https://t.me/EARN_WITH_RADHIKA/?text=Hello%20Radhika%20Ma%27am%2C%20I%20would%20like%20to%20join%20the%20Starter%20Desk%20(%E2%82%B9500%20%2F%2030%20days)%20plan.%20Please%20share%20the%20onboarding%20details."
+                class="btn btn-primary" data-telegram-plan="Starter Desk (₹500 / 30 days)" target="_blank"
+                rel="noopener noreferrer">Join Plan on
+                Telegram</a>
+              <a href="https://wa.me/27687207274" class="btn btn-outline"
+                data-whatsapp-plan="Starter Desk (₹500 / 30 days)" target="_blank" rel="noopener noreferrer">Inquire
+                on WhatsApp</a>
+            </div>
+          </div>
+
+          <!-- Tier 2 (Featured) -->
+          <div class="plan-card featured">
+            <span class="plan-ribbon">Most Chosen</span>
+            <div class="plan-tier">Pro</div>
+            <h3 class="plan-name">Pro Research</h3>
+            <p class="plan-desc">Broader index coverage and deeper pre-market risk notes.</p>
+            <div class="plan-price-wrap">
+              <div class="plan-price">₹1,000</div>
+              <div class="plan-period">3 months access</div>
+            </div>
+            <ul class="plan-features">
+              <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                  <polyline points="20 6 9 17 4 12" />
+                </svg><span>4–6 intraday study setups daily</span></li>
+              <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                  <polyline points="20 6 9 17 4 12" />
+                </svg><span>Nifty + Bank Nifty + Sensex</span></li>
+              <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                  <polyline points="20 6 9 17 4 12" />
+                </svg><span>Chart breakdown &amp; risk notes</span></li>
+              <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                  <polyline points="20 6 9 17 4 12" />
+                </svg><span>Priority WhatsApp desk Q&amp;A</span></li>
+            </ul>
+            <div class="plan-actions">
+              <a href="https://t.me/EARN_WITH_RADHIKA/?text=Hello%20Radhika%20Ma%27am%2C%20I%20would%20like%20to%20join%20the%20Pro%20Research%20(%E2%82%B91%2C000%20%2F%203%20months)%20plan.%20Please%20share%20the%20onboarding%20details."
+                class="btn btn-primary" data-telegram-plan="Pro Research (₹1,000 / 3 months)" target="_blank"
+                rel="noopener noreferrer">Join Plan on
+                Telegram</a>
+              <a href="https://wa.me/27687207274" class="btn btn-outline"
+                data-whatsapp-plan="Pro Research (₹1,000 / 3 months)" target="_blank" rel="noopener noreferrer">Inquire
+                on WhatsApp</a>
+            </div>
+          </div>
+
+          <!-- Tier 3 -->
+          <div class="plan-card">
+            <div class="plan-tier">Premium</div>
+            <h3 class="plan-name">Elite Mentorship</h3>
+            <p class="plan-desc">Full-year structured mentorship with weekly 1-on-1 reviews.</p>
+            <div class="plan-price-wrap">
+              <div class="plan-price">₹2,999</div>
+              <div class="plan-period">1 year access</div>
+            </div>
+            <ul class="plan-features">
+              <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                  <polyline points="20 6 9 17 4 12" />
+                </svg><span>6–10 multi-segment study setups</span></li>
+              <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                  <polyline points="20 6 9 17 4 12" />
+                </svg><span>Intraday + BTST &amp; swing notes</span></li>
+              <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                  <polyline points="20 6 9 17 4 12" />
+                </svg><span>2 weekly 1-on-1 journal reviews</span></li>
+              <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                  <polyline points="20 6 9 17 4 12" />
+                </svg><span>Alumni research community</span></li>
+            </ul>
+            <div class="plan-actions">
+              <a href="https://t.me/EARN_WITH_RADHIKA/?text=Hello%20Radhika%20Ma%27am%2C%20I%20would%20like%20to%20join%20the%20Elite%20Mentorship%20(%E2%82%B92%2C999%20%2F%201%20year)%20plan.%20Please%20share%20the%20onboarding%20details."
+                class="btn btn-primary" data-telegram-plan="Elite Mentorship (₹2,999 / 1 year)" target="_blank"
+                rel="noopener noreferrer">Join Plan on
+                Telegram</a>
+              <a href="https://wa.me/27687207274" class="btn btn-outline"
+                data-whatsapp-plan="Elite Mentorship (₹2,999 / 1 year)" target="_blank"
+                rel="noopener noreferrer">Inquire on WhatsApp</a>
+            </div>
+          </div>
+
+          <!-- Tier 4 -->
+          <div class="plan-card">
+            <div class="plan-tier">Ultimate</div>
+            <h3 class="plan-name">Inner Circle</h3>
+            <p class="plan-desc">Direct mentorship access for a small, committed cohort.</p>
+            <div class="plan-price-wrap">
+              <div class="plan-price">₹4,999</div>
+              <div class="plan-period">Lifetime one-time access</div>
+            </div>
+            <ul class="plan-features">
+              <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                  <polyline points="20 6 9 17 4 12" />
+                </svg><span>Everything in Elite Mentorship</span></li>
+              <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                  <polyline points="20 6 9 17 4 12" />
+                </svg><span>Direct WhatsApp &amp; phone desk</span></li>
+              <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                  <polyline points="20 6 9 17 4 12" />
+                </svg><span>Live chart screen-share sessions</span></li>
+              <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                  <polyline points="20 6 9 17 4 12" />
+                </svg><span>Positional, IPO &amp; offline meet seats</span></li>
+            </ul>
+            <div class="plan-actions">
+              <a href="https://t.me/EARN_WITH_RADHIKA/?text=Hello%20Radhika%20Ma%27am%2C%20I%20would%20like%20to%20join%20the%20Inner%20Circle%20(%E2%82%B94%2C999%20%2F%20Lifetime)%20plan.%20Please%20share%20the%20onboarding%20details."
+                class="btn btn-primary" data-telegram-plan="Inner Circle (₹4,999 / Lifetime)" target="_blank"
+                rel="noopener noreferrer">Join Plan on
+                Telegram</a>
+              <a href="https://wa.me/27687207274" class="btn btn-outline"
+                data-whatsapp-plan="Inner Circle (₹4,999 / Lifetime)" target="_blank" rel="noopener noreferrer">Inquire
+                on WhatsApp</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="section section-surface">
+      <div class="container">
+        <div class="section-header centered">
+          <span class="eyebrow">Community Voices</span>
+          <h2 class="section-title">What Members <span>Value Most</span></h2>
+          <p class="section-subtitle">Feedback on process, clarity, and risk habits—not profit promises.</p>
+        </div>
+
+        <div class="testimonials-grid">
+          <div class="testimonial-card">
+            <p class="testimonial-quote">
+              “Radhika’s insistence on marking invalidation before entering completely stopped my habit of averaging
+              losing options trades.”
+            </p>
+            <div class="testimonial-author">
+              <div class="author-info">
+                <div class="author-avatar">AK</div>
+                <div>
+                  <div class="author-name">Ankit K.</div>
+                  <div class="author-loc">Ahmedabad, GJ</div>
+                </div>
+              </div>
+              <span class="outcome-tag">Better Discipline</span>
+            </div>
+          </div>
+
+          <div class="testimonial-card">
+            <p class="testimonial-quote">
+              “The pre-market notes in English and Hindi made Nifty structure click for me. Having direct WhatsApp
+              support removes confusion quickly.”
+            </p>
+            <div class="testimonial-author">
+              <div class="author-info">
+                <div class="author-avatar">NP</div>
+                <div>
+                  <div class="author-name">Neha P.</div>
+                  <div class="author-loc">Surat, GJ</div>
+                </div>
+              </div>
+              <span class="outcome-tag">Clearer Structure</span>
+            </div>
+          </div>
+
+          <div class="testimonial-card">
+            <p class="testimonial-quote">
+              “The weekly journal reviews showed me where I was overtrading mid-day chop. Now I wait for clean structure
+              levels.”
+            </p>
+            <div class="testimonial-author">
+              <div class="author-info">
+                <div class="author-avatar">MV</div>
+                <div>
+                  <div class="author-name">Mihir V.</div>
+                  <div class="author-loc">Vadodara, GJ</div>
+                </div>
+              </div>
+              <span class="outcome-tag">Structured Process</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="section" id="faq">
+      <div class="container">
+        <div class="section-header centered">
+          <span class="eyebrow" data-i18n="faq_eyebrow">Questions &amp; Answers</span>
+          <h2 class="section-title" data-i18n="faq_title">Frequently Asked <span>Questions</span></h2>
+        </div>
+
+        <div class="faq-list">
+          <div class="faq-item open">
+            <button type="button" class="faq-trigger" aria-expanded="true">
+              <span>How do I connect or get onboarded after choosing a plan?</span>
+              <svg class="faq-chevron" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                stroke-width="2.2">
+                <polyline points="6 9 12 15 18 9" />
+              </svg>
+            </button>
+            <div class="faq-body">
+              Click any <strong>Join Plan on Telegram</strong> button to open our direct Telegram desk
+              (<code>@EARN_WITH_RADHIKA</code>) with your joining request, or click <strong>Inquire on WhatsApp</strong>
+              to chat on WhatsApp. Our team verifies your details and shares group access directly.
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-trigger" aria-expanded="false">
+              <span>Is Radhika Trader SEBI registered?</span>
+              <svg class="faq-chevron" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                stroke-width="2.2">
+                <polyline points="6 9 12 15 18 9" />
+              </svg>
+            </button>
+            <div class="faq-body">
+              No. Radhika Trader is strictly an educational market-structure and trading-discipline community and is not
+              a SEBI-registered investment adviser or research analyst. All notes are for educational study only, and
+              you are responsible for your own trading decisions.
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-trigger" aria-expanded="false">
+              <span>Can a complete beginner join?</span>
+              <svg class="faq-chevron" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                stroke-width="2.2">
+                <polyline points="6 9 12 15 18 9" />
+              </svg>
+            </button>
+            <div class="faq-body">
+              Yes. We recommend starting with our Free Telegram channel and using the Risk Calculator on this page for a
+              couple of weeks before considering any paid plan. Beginners should focus on paper trading and small
+              position sizes first.
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-trigger" aria-expanded="false">
+              <span>Which languages are supported?</span>
+              <svg class="faq-chevron" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                stroke-width="2.2">
+                <polyline points="6 9 12 15 18 9" />
+              </svg>
+            </button>
+            <div class="faq-body">
+              Community notes, chart explanations, and support are available in <strong>English and Hindi</strong>.
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-trigger" aria-expanded="false">
+              <span>What is the refund policy?</span>
+              <svg class="faq-chevron" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                stroke-width="2.2">
+                <polyline points="6 9 12 15 18 9" />
+              </svg>
+            </button>
+            <div class="faq-body">
+              Because digital research access and community slots are provisioned immediately upon confirmation,
+              memberships are non-refundable once activated. Please test the free community first before subscribing.
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Final CTA Banner -->
+    <section class="section section-tight">
+      <div class="container">
+        <div class="cta-banner">
+          <h2 data-i18n="cta_title">Preparation Beats Prediction. Ready to Learn?</h2>
+          <p data-i18n="cta_sub">Start in our free community or message the Radhika Trader desk directly on WhatsApp for
+            plan details and schedule.</p>
+          <div class="cta-banner-actions">
+            <a href="https://t.me/+WC3pLHsRk4VjYmY1" class="btn btn-primary btn-lg" data-telegram-channel
+              target="_blank" rel="noopener noreferrer">
+              Join Free Telegram Channel
+            </a>
+            <a href="https://wa.me/27687207274" class="btn btn-whatsapp btn-lg" data-whatsapp-link target="_blank"
+              rel="noopener noreferrer">
+              Chat on WhatsApp Now
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="brand" style="margin-bottom:12px;">
+            <div class="brand-mark">RT</div>
+            <div>
+              <div class="footer-brand-name" data-cfg="brandName">Radhika Trader</div>
+              <div class="brand-sub" data-cfg="brandSubtitle">Market Structure &amp; Risk Education</div>
+            </div>
+          </div>
+          <p style="margin:0; color:#94a3b8; max-width:320px;">
+            An educational trading community built around technical structure, risk discipline, and continuous
+            post-market review.
+          </p>
+          <div class="footer-socials" aria-label="Social Links">
+            <a href="https://wa.me/27687207274" class="social-btn" data-whatsapp-link target="_blank"
+              rel="noopener noreferrer" aria-label="WhatsApp">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path
+                  d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z" />
+              </svg>
+            </a>
+            <a href="https://t.me/+WC3pLHsRk4VjYmY1" class="social-btn" data-telegram-channel target="_blank"
+              rel="noopener noreferrer" aria-label="Telegram">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M22 2L11 13" />
+                <path d="M22 2L15 22L11 13L2 9L22 2Z" />
+              </svg>
+            </a>
+            <a href="#youtube" class="social-btn" data-social="youtube" target="_blank" rel="noopener noreferrer"
+              aria-label="YouTube">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path
+                  d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.4 19c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.25 29 29 0 0 0-.46-5.33z" />
+                <polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02" />
+              </svg>
+            </a>
+            <a href="#instagram" class="social-btn" data-social="instagram" target="_blank" rel="noopener noreferrer"
+              aria-label="Instagram">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <rect x="2" y="2" width="20" height="20" rx="5" ry="5" />
+                <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" />
+                <line x1="17.5" y1="6.5" x2="17.51" y2="6.5" />
+              </svg>
+            </a>
+          </div>
+        </div>
+
+        <div>
+          <h4 class="footer-heading">Navigation</h4>
+          <ul class="footer-links">
+            <li><a href="#top">Home</a></li>
+            <li><a href="#method">Methodology</a></li>
+            <li><a href="#cases">Case Studies</a></li>
+            <li><a href="#calculator">Risk Calculator</a></li>
+            <li><a href="#plans">Plans</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="footer-heading">Direct Contact</h4>
+          <ul class="footer-links">
+            <li><a href="https://t.me/+WC3pLHsRk4VjYmY1" data-telegram-channel target="_blank"
+                rel="noopener noreferrer">Telegram Channel: Join Free</a></li>
+            <li><a href="https://t.me/EARN_WITH_RADHIKA/" data-telegram-plan target="_blank"
+                rel="noopener noreferrer">Telegram Chat: <span
+                  data-cfg="telegramSupportHandle">@EARN_WITH_RADHIKA</span></a></li>
+            <li><a href="https://wa.me/27687207274" data-whatsapp-link target="_blank"
+                rel="noopener noreferrer">WhatsApp: <span data-cfg="whatsappDisplay">+27 68 720 7274</span></a></li>
+            <li><a href="mailto:support.radhika@gmail.com" data-email-link><span
+                  data-cfg="email">support.radhika@gmail.com</span></a></li>
+            <li style="color:#94a3b8; font-size:0.82rem; line-height:1.5;" data-cfg="officeAddress">Suite 408, Corporate
+              Enclave, SG Highway, Ahmedabad, Gujarat - 380054</li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="footer-heading">Legal</h4>
+          <ul class="footer-links">
+            <li><button type="button" data-legal="privacy">Privacy Policy</button></li>
+            <li><button type="button" data-legal="terms">Terms of Service</button></li>
+            <li><button type="button" data-legal="refund">Refund Policy</button></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-disclaimer">
+        <strong>Risk &amp; Regulatory Disclaimer</strong>
+        Trading in stocks, options, futures, and derivatives carries substantial financial risk and is not suitable for
+        every investor. Past examples or educational case studies are not indicative of future performance, and no
+        returns or profits are guaranteed. Radhika Trader is an educational community and is not a SEBI-registered
+        investment adviser or research analyst. Please consult a qualified, SEBI-registered financial professional
+        before making investment decisions.
+      </div>
+
+      <div class="footer-bottom">
+        &copy; <span id="currentYear">2026</span> Radhika Trader. All rights reserved.
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating Telegram & WhatsApp Concierge -->
+  <div class="floating-dock" aria-label="Quick Contact Options">
+    <a href="https://t.me/EARN_WITH_RADHIKA/" class="floating-telegram" data-telegram-plan target="_blank"
+      rel="noopener noreferrer" aria-label="Chat with Radhika Trader on Telegram">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+        aria-hidden="true">
+        <path d="M22 2L11 13" />
+        <path d="M22 2L15 22L11 13L2 9L22 2Z" />
+      </svg>
+      <span>Telegram Desk</span>
+    </a>
+    <a href="https://wa.me/27687207274" class="floating-whatsapp" data-whatsapp-link target="_blank"
+      rel="noopener noreferrer" aria-label="Chat with Radhika Trader on WhatsApp">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+        aria-hidden="true">
+        <path
+          d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z" />
+      </svg>
+      <span>WhatsApp</span>
+    </a>
+  </div>
+
+  <!-- Contact Desk Modal (Telegram + WhatsApp) -->
+  <div class="modal-backdrop" id="inquiryModal" aria-hidden="true" role="dialog" aria-modal="true"
+    aria-labelledby="inquiryModalTitle">
+    <div class="modal-card">
+      <div class="modal-head">
+        <h3 id="inquiryModalTitle">Contact Radhika Trader Desk</h3>
+        <button type="button" class="modal-close" data-close-modal aria-label="Close modal">&times;</button>
+      </div>
+      <form class="modal-form" id="inquiryForm">
+        <div class="modal-field">
+          <label for="inqName">Your Name</label>
+          <input type="text" id="inqName" placeholder="e.g., Priya Shah" required />
+        </div>
+        <div class="modal-field">
+          <label for="inqPlan">Interested Plan / Topic</label>
+          <select id="inqPlan">
+            <option value="General Inquiry">General Inquiry / Free Community</option>
+            <option value="Starter Desk (₹500 / 30 days)">Starter Desk (₹500 / 30 days)</option>
+            <option value="Pro Research (₹1,000 / 3 months)">Pro Research (₹1,000 / 3 months)</option>
+            <option value="Elite Mentorship (₹2,999 / 1 year)">Elite Mentorship (₹2,999 / 1 year)</option>
+            <option value="Inner Circle (₹4,999 / Lifetime)">Inner Circle (₹4,999 / Lifetime)</option>
+          </select>
+        </div>
+        <div class="modal-field">
+          <label for="inqLang">Preferred Language</label>
+          <select id="inqLang">
+            <option value="English">English</option>
+            <option value="Hindi">Hindi</option>
+          </select>
+        </div>
+        <div class="modal-field">
+          <label for="inqNote">Question (Optional)</label>
+          <textarea id="inqNote" rows="2" placeholder="Tell us your experience level or question..."></textarea>
+        </div>
+        <div class="modal-actions-grid">
+          <button type="button" id="submitTelegram" class="btn btn-primary btn-lg">
+            Chat on Telegram
+          </button>
+          <button type="submit" class="btn btn-whatsapp btn-lg">
+            Chat on WhatsApp
+          </button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- Legal Info Modal -->
+  <div class="modal-backdrop" id="legalModal" aria-hidden="true" role="dialog" aria-modal="true"
+    aria-labelledby="legalModalTitle">
+    <div class="modal-card">
+      <div class="modal-head">
+        <h3 id="legalModalTitle">Policy</h3>
+        <button type="button" class="modal-close" data-close-modal aria-label="Close modal">&times;</button>
+      </div>
+      <div id="legalModalBody" style="font-size:0.92rem; color:var(--ink-secondary); line-height:1.65;"></div>
+    </div>
+  </div>
+
+  <script src="config.js"></script>
+  <script src="app.js"></script>
+</body>
+
+</html>
